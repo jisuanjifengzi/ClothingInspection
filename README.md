@@ -1,5 +1,3 @@
----
-
 # 🛡️ 智衣盾 (ZhiYiDun) - 商家端专属智能风控助手
 
 > **Intelligent Risk Management & Defect Detection System for Clothing E-commerce**

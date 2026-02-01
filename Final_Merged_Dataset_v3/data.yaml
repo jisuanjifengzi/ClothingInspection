@@ -1,0 +1,9 @@
+path: E:/CodeBase_YangJunJie/ClothingInspection/Final_Merged_Dataset_v3  # <-- 注意是 v3
+train: images/train
+val: images/val
+
+nc: 3
+names:
+  0: hole     # 对应 hole_xxx.jpg
+  1: stain    # 对应 stain_xxx.jpg (新油污数据)
+  2: wrinkle  # 对应 wrinkle_xxx.jpg

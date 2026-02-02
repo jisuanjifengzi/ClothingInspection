@@ -2,11 +2,11 @@ import cv2
 from ultralytics import YOLO
 
 # 加载模型
-model = YOLO(r"E:\CodeBase_YangJunJie\ClothingInspection\runs\detect\Final_Model_V5\weights\best.pt")
-image_path = r"E:\CodeBase_YangJunJie\ClothingInspection\Final_Merged_Dataset_v3\images\val\085116_jpg.rf.905667a3bab9245eb38766ab01e15d09.jpg"
+model = YOLO(r"E:\CodeBase_YangJunJie\ClothingInspection\runs\detect\Final_Model_V6\weights\best.pt")
+image_path = r"E:\CodeBase_YangJunJie\ClothingInspection\Fabric Hole Detection Project.v1i.yolov11\train\images\240_F_145470750_xzAxT3pNBC4D7GiiebRd3a2KcfDdZ2zN_jpg.rf.f38fd91ebcdee0490a65383d50bb0e02.jpg"
 
 # 推理
-results = model.predict(source=image_path, conf=0.25)
+results = model.predict(source=image_path, conf=0.5)
 result = results[0]
 
 # 【核心步骤】让 YOLO 帮你把框画在图上，生成一张新图
